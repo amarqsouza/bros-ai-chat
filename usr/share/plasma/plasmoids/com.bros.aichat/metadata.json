@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "amarqsouza@hotmail.com",
+                "Name": "Anderson Marques"
+            }
+        ],
+        "Category": "Online Services",
+        "Description": "Carrega os principais serviços de IA como um aplicativo, com troca rápida de LLM.",
+        "Description[pt_BR]": "Carrega os principais serviços de IA como um aplicativo, com troca rápida de LLM.",
+        "Icon": "bros-ai-chat",
+        "Id": "com.bros.aichat",
+        "License": "GPL-2.0+",
+        "Name": "Br OS AI Chat",
+        "Name[pt_BR]": "Br OS AI Chat",
+        "Website": "https://github.com/amarqsouza"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

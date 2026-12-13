@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd" >
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <!-- Serviço de IA atualmente carregado. Padrão de fábrica: Claude. -->
+    <entry name="url" type="String">
+        <default>https://claude.com/</default>
+    </entry>
+    <entry name="useMinViewWidth" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="minViewWidth" type="Int">
+      <default>600</default>
+    </entry>
+    <entry name="constantZoomFactor" type="Int">
+      <default>100</default>
+    </entry>
+    <entry name="icon" type="String">
+      <label>Nome do ícone usado na representação compacta (ex.: no painel).</label>
+      <default>bros-ai-chat</default>
+    </entry>
+  </group>
+</kcfg>
